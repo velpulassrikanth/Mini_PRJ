@@ -1,0 +1,5 @@
+ls -ltr
+ll
+clear
+ls -ltr
+clear
